@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(winget show *)",
+      "WebSearch",
+      "Bash(curl -sI \"https://github.com/cli/cli/releases/download/v2.95.0/gh_2.95.0_windows_amd64.msi\")",
+      "Bash(msiexec /i gh_2.95.0_windows_amd64.msi /qn /norestart)",
+      "Bash(echo \"exit: $?\")",
+      "Read(//c/Users/王少博/scoop/shims/**)",
+      "Read(//c/Users/王少博/AppData/Local/Microsoft/WinGet/**)",
+      "Bash(pip install *)",
+      "Bash(mkdir -p /tmp/gh-extract)",
+      "Bash(msiextract gh_2.95.0_windows_amd64.msi -C /tmp/gh-extract)",
+      "Bash(7z x *)",
+      "Bash(cp /tmp/gh-portable/bin/gh.exe ./bin/gh.exe)",
+      "Bash(mkdir -p bin)",
+      "Bash(cp /tmp/gh-portable/bin/gh.exe ./bin/)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(git add *)"
+    ]
+  }
+}

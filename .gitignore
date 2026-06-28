@@ -1,0 +1,10 @@
+node_modules/
+dist/
+release/
+dist-electron/
+.DS_Store
+Thumbs.db
+*.log
+bin/gh.exe
+gh_cli.zip
+gh_2.95.0_windows_amd64.msi
